@@ -1,0 +1,21 @@
+INFO:root:LAB5_START
+INFO:root:[STEP 2] Dev Container Started
+INFO:root:PKG_OK: requests
+INFO:root:PKG_OK: ncclient
+INFO:root:PKG_OK: xmltodict
+INFO:root:CONNECT_OK: RESTCONF
+INFO:root:RESTCONF_REQ_OK:specs
+INFO:root:RAW_SAVED=restconf_specs.json
+INFO:root:PARSE_JSON_OK:specs
+INFO:root:RESTCONF_REQ_OK:interfaces
+INFO:root:RAW_SAVED=restconf_interfaces.json
+INFO:root:PARSE_JSON_OK:interfaces
+INFO:root:CONNECT_OK: NETCONF
+INFO:root:NETCONF_RPC_OK:specs
+INFO:root:RAW_SAVED=netconf_specs.xml
+INFO:root:PARSE_XML_OK:specs
+INFO:root:NETCONF_RPC_OK:interfaces
+INFO:root:RAW_SAVED=netconf_interfaces.xml
+INFO:root:PARSE_XML_OK:interfaces
+INFO:root:REPORT_SAVED=lab5_report.txt
+INFO:root:LAB5_END

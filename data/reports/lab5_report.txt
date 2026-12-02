@@ -1,0 +1,56 @@
+
+RESTCONF Device Info:
+    Hostname: Hai-NETCONF, Version: 17.15, Model: C8000V
+
+NETCONF Device Info:
+    Hostname: Hai-NETCONF, Version: 17.15, Model: C8000V
+
+Comparison:
+    Device info match: True
+    Interface info match: True
+    
+RESTCONF Interfaces:
+    Name: GigabitEthernet1, IP: 10.10.20.148, Enabled: True
+    Name: GigabitEthernet2, IP: None, Enabled: True
+    Name: GigabitEthernet2.100, IP: None, Enabled: True
+    Name: GigabitEthernet3, IP: None, Enabled: True
+    Name: GigabitEthernet3.10, IP: 192.168.10.1, Enabled: True
+    Name: GigabitEthernet3.100, IP: None, Enabled: True
+    Name: GigabitEthernet3.110, IP: 192.168.110.1, Enabled: True
+    Name: GigabitEthernet3.120, IP: 192.168.120.1, Enabled: True
+    Name: GigabitEthernet3.130, IP: 192.168.130.1, Enabled: True
+    Name: GigabitEthernet3.210, IP: None, Enabled: True
+    Name: GigabitEthernet3.220, IP: None, Enabled: True
+    Name: GigabitEthernet3.230, IP: None, Enabled: True
+    Name: GigabitEthernet3.901, IP: 192.0.2.1, Enabled: True
+    Name: Loopback1, IP: 10.1.1.1, Enabled: True
+    Name: Loopback2, IP: 10.57.2.1, Enabled: True
+    Name: Loopback3, IP: 10.57.3.1, Enabled: True
+    Name: Loopback4, IP: 10.57.4.1, Enabled: True
+    Name: Loopback22, IP: 10.2.1.1, Enabled: True
+    Name: Loopback100, IP: 10.100.100.1, Enabled: True
+    Name: Loopback101, IP: 10.101.1.1, Enabled: True
+    Name: Loopback102, IP: 10.102.1.1, Enabled: True
+
+NETCONF Interfaces:
+    Name: GigabitEthernet1, IP: 10.10.20.148, Enabled: True
+    Name: GigabitEthernet2, IP: None, Enabled: True
+    Name: GigabitEthernet2.100, IP: None, Enabled: True
+    Name: GigabitEthernet3, IP: None, Enabled: True
+    Name: GigabitEthernet3.10, IP: 192.168.10.1, Enabled: True
+    Name: GigabitEthernet3.100, IP: None, Enabled: True
+    Name: GigabitEthernet3.110, IP: 192.168.110.1, Enabled: True
+    Name: GigabitEthernet3.120, IP: 192.168.120.1, Enabled: True
+    Name: GigabitEthernet3.130, IP: 192.168.130.1, Enabled: True
+    Name: GigabitEthernet3.210, IP: None, Enabled: True
+    Name: GigabitEthernet3.220, IP: None, Enabled: True
+    Name: GigabitEthernet3.230, IP: None, Enabled: True
+    Name: GigabitEthernet3.901, IP: 192.0.2.1, Enabled: True
+    Name: Loopback1, IP: 10.1.1.1, Enabled: True
+    Name: Loopback2, IP: 10.57.2.1, Enabled: True
+    Name: Loopback3, IP: 10.57.3.1, Enabled: True
+    Name: Loopback4, IP: 10.57.4.1, Enabled: True
+    Name: Loopback22, IP: 10.2.1.1, Enabled: True
+    Name: Loopback100, IP: 10.100.100.1, Enabled: True
+    Name: Loopback101, IP: 10.101.1.1, Enabled: True
+    Name: Loopback102, IP: 10.102.1.1, Enabled: True
